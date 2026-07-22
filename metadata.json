@@ -1,0 +1,6 @@
+{
+  "name": "수준별 활동 변형기",
+  "description": "수업 활동 1개를 상위·기본·도움 3단계로 맞춤 자동 변형하는 교사용 수업 설계 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
